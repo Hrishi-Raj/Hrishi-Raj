@@ -1,6 +1,6 @@
 # Hi, I'm Hrishi Raj 👋
 
-Software Development Engineer II at **DeepMatrix**, building geospatial pipelines and distributed backend systems. Previously at **Amazon** and **SMS DataTech (Tokyo)**. B.Tech in Computer Science, **IIT Jodhpur**.
+Senior Software Development Engineer at **DeepMatrix**, building geospatial pipelines and distributed backend systems. Previously at **Amazon** and **SMS DataTech (Tokyo)**. B.Tech in Computer Science, **IIT Jodhpur**.
 
 - 🔭 Currently building photogrammetry and geospatial processing pipelines at DeepMatrix
 - ⚡ Fun fact: I build and ship games solo on the Play Store, and I once worked for a Tokyo-based team
